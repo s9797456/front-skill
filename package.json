@@ -1,0 +1,52 @@
+{
+  "name": "front-skill",
+  "version": "0.0.1",
+  "description": "Agent Skill: Lattice neumorphism design language and field-content weighting for enterprise admin systems and personal HTML operation scripts.",
+  "type": "module",
+  "bin": {
+    "front-skill": "bin/front-skill.mjs"
+  },
+  "files": [
+    "bin",
+    "skills",
+    "scripts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "demo"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs",
+    "prepack": "npm run validate"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skills",
+    "skill",
+    "frontend-design",
+    "ui-design",
+    "design-system",
+    "neumorphism",
+    "lattice",
+    "enterprise-software",
+    "field-weight",
+    "codex",
+    "copilot"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "sunpengfei",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/s9797456/front-skill.git"
+  },
+  "homepage": "https://github.com/s9797456/front-skill#readme",
+  "bugs": {
+    "url": "https://github.com/s9797456/front-skill/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
